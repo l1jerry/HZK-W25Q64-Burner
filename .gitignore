@@ -1,0 +1,22 @@
+# Keil 构建产物
+fw/Objects/*
+!fw/Objects/Project.hex
+fw/Listings/*
+fw/*.uvguix.*
+*.o
+*.d
+*.crf
+*.axf
+*.map
+*.lnp
+*.dep
+*.iex
+*.htm
+*.sct
+
+# Python
+__pycache__/
+*.pyc
+
+# 工具本地配置
+tools/.hzk_tool.json
